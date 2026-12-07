@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Vem ver — Só para convidados</title>
+<meta name="description" content="Acesso exclusivo para convidados. Clique em continuar." />
+<meta property="og:title" content="Vem ver — Só para convidados" />
+<meta property="og:description" content="Acesso exclusivo para convidados. Clique em continuar." />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap" rel="stylesheet" />
+
+<!-- TikTok Pixel Code Start -->
+<script>
+!function (w, d, t) {
+  w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
+var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
+;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+
+
+  ttq.load('D73NTQJC77UCBSL4P0O0');
+  ttq.page();
+}(window, document, 'ttq');
+</script>
+<!-- TikTok Pixel Code End -->
+
+<style>
+  :root {
+    --invite-bg: #26040C;
+    --invite-glow: #4B051B;
+    --invite-card: #FBF5F6;
+    --invite-rose: #D60B4C;
+    --invite-rose-deep: #9C002F;
+    --invite-rose-light: #F9356F;
+    --invite-pill-bg: #FFEDEF;
+    --invite-pill-border: #FFCBD2;
+    --invite-muted: #95606C;
+    --invite-glow-soft: rgba(227, 39, 98, 0.25);
+    --invite-glow-strong: rgba(227, 39, 98, 0.4);
+  }
+
+  * { box-sizing: border-box; }
+
+  html, body { margin: 0; padding: 0; }
+
+  body {
+    background-color: var(--invite-bg);
+    color: var(--invite-card);
+    font-family: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+
+  .invite-page {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    padding: 1.5rem;
+    font-family: "Poppins", system-ui, -apple-system, "Segoe UI", sans-serif;
+    background:
+      radial-gradient(circle at 5% 5%, var(--invite-glow), transparent 35%),
+      radial-gradient(circle at 98% 98%, var(--invite-glow), transparent 35%),
+      var(--invite-bg);
+    user-select: none;
+    -webkit-user-select: none;
+  }
+
+  .invite-float {
+    position: absolute;
+    font-size: 1.6rem;
+    opacity: 0.18;
+    filter: blur(1px);
+    pointer-events: none;
+    animation: invite-drift 9s ease-in-out infinite;
+  }
+
+  @keyframes invite-drift {
+    0%, 100% { transform: translateY(0) rotate(-6deg); }
+    50% { transform: translateY(-14px) rotate(6deg); }
+  }
+
+  .invite-card {
+    position: relative;
+    width: 100%;
+    max-width: 400px;
+    padding: 2rem 1.5rem 1.5rem;
+    border-radius: 2.2rem;
+    background: var(--invite-card);
+    text-align: center;
+    box-shadow: 0 0 60px var(--invite-glow-soft), 0 30px 60px rgba(0, 0, 0, 0.45);
+  }
+
+  .invite-dots {
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    margin-bottom: 1.2rem;
+  }
+
+  .invite-dots span {
+    width: 12px;
+    height: 12px;
+    border-radius: 9999px;
+    background: radial-gradient(circle at 35% 30%, var(--invite-rose-light), var(--invite-rose));
+  }
+
+  .invite-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.6rem 1.35rem;
+    border-radius: 9999px;
+    border: 1px solid var(--invite-pill-border);
+    background: var(--invite-pill-bg);
+    color: var(--invite-rose);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+  }
+
+  .invite-title {
+    margin: 1.6rem 0 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    color: var(--invite-rose);
+    font-size: 2.25rem;
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  .invite-title .emoji { font-size: 2.4rem; }
+
+  .invite-btn {
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+    width: 100%;
+    cursor: pointer;
+    border: 0;
+    padding: 1.2rem 1rem;
+    border-radius: 1.1rem;
+    font-family: inherit;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #FFFFFF;
+    background: linear-gradient(180deg, var(--invite-rose-light), var(--invite-rose) 60%, #BF0040);
+    box-shadow: 0 6px 0 var(--invite-rose-deep), 0 14px 30px var(--invite-glow-strong);
+    transition: transform 0.12s ease, box-shadow 0.12s ease;
+  }
+
+  .invite-btn:hover { transform: translateY(-1px); }
+
+  .invite-btn:active {
+    transform: translateY(5px);
+    box-shadow: 0 1px 0 var(--invite-rose-deep), 0 6px 14px var(--invite-glow-strong);
+  }
+
+  .invite-foot {
+    margin-top: 1.4rem;
+    color: var(--invite-muted);
+    font-size: 0.82rem;
+    font-weight: 600;
+  }
+</style>
+</head>
+
+<body>
+<main class="invite-page">
+  <span class="invite-float" style="top:9%;left:10%" aria-hidden="true">🎀</span>
+  <span class="invite-float" style="top:14%;right:11%;animation-delay:-3s" aria-hidden="true">🌸</span>
+  <span class="invite-float" style="bottom:14%;left:12%;animation-delay:-5s" aria-hidden="true">💖</span>
+  <span class="invite-float" style="bottom:10%;right:9%;animation-delay:-2s" aria-hidden="true">🎀</span>
+
+  <section class="invite-card">
+    <div class="invite-dots" aria-hidden="true">
+      <span></span><span></span><span></span>
+    </div>
+
+    <div class="invite-pill">
+      <span>🎀</span>
+      <span>SÓ PARA CONVIDADOS</span>
+      <span>🎀</span>
+    </div>
+
+    <h1 class="invite-title">
+      <span class="emoji">👇</span>
+      <span>VEM VER</span>
+      <span class="emoji">👇</span>
+    </h1>
+
+    <a class="invite-btn cta" href="https://phantoms.group/l/35c992fa?shk=e99k0qn1">
+      Continuar 💖
+    </a>
+
+    <p class="invite-foot">✨ Ambiente seguro e protegido ✨</p>
+  </section>
+</main>
+
+<script>
+  document.querySelectorAll("a.invite-btn").forEach(function (btn) {
+    btn.addEventListener("click", function () {
+      try {
+        if (window.ttq && window.ttq.track) window.ttq.track("ClickButton");
+      } catch (e) {}
+    });
+  });
+
+
+</script>
+
+<script>
+(function () {
+  var KEY = "shark_utms";
+  var PARAMS = ["utm_source","utm_medium","utm_campaign","utm_content","utm_term","utm_id",
+    "fbclid","ttclid","gclid","_fbp","tsclid","click_id","kwai_click_id","kwclid","callback",
+    "src","sck","xcod","cv","shk","ph","_bp","_sp","salesCode","codigo_de_vendas"];
+
+  // 1) captura da URL atual
+  var captured = {};
+  try {
+    var qs = new URLSearchParams(window.location.search);
+    PARAMS.forEach(function (p) {
+      var v = qs.get(p);
+      if (v) captured[p] = v;
+    });
+  } catch (e) {}
+
+  // 2) mescla com sessionStorage (multi-hop)
+  var stored = {};
+  try { stored = JSON.parse(sessionStorage.getItem(KEY) || "{}") || {}; } catch (e) {}
+  var all = {};
+  Object.keys(stored).forEach(function (k) { all[k] = stored[k]; });
+  Object.keys(captured).forEach(function (k) { all[k] = captured[k]; });
+  try { sessionStorage.setItem(KEY, JSON.stringify(all)); } catch (e) {}
+
+  // 3) monta o link: params originais do destino vencem
+  function buildLink(href) {
+    try {
+      var u = new URL(href, window.location.href);
+      Object.keys(all).forEach(function (k) {
+        if (!u.searchParams.has(k)) u.searchParams.set(k, all[k]);
+      });
+      return u.toString();
+    } catch (e) {
+      return href;
+    }
+  }
+  window.SHARK_BUILD_LINK = buildLink;
+
+  // 4) reescreve âncoras no load (e as inseridas depois)
+  var SEL = 'a.button, a.cta, a[href*="/l/"], a[href*="/c/"], a[href*="/b/"]';
+  function rewrite(root) {
+    var list;
+    try { list = (root.querySelectorAll ? root.querySelectorAll(SEL) : []); } catch (e) { return; }
+    if (root.matches && root.matches(SEL)) rewriteOne(root);
+    Array.prototype.forEach.call(list, rewriteOne);
+  }
+  function rewriteOne(a) {
+    if (a.getAttribute("data-shark") === "1") return;
+    var h = a.getAttribute("href");
+    if (!h || h.charAt(0) === "#" || /^(javascript|mailto|tel):/i.test(h)) return;
+    a.setAttribute("href", buildLink(h));
+    a.setAttribute("data-shark", "1");
+  }
+  rewrite(document);
+  try {
+    new MutationObserver(function (muts) {
+      muts.forEach(function (m) {
+        Array.prototype.forEach.call(m.addedNodes, function (n) {
+          if (n.nodeType === 1) rewrite(n);
+        });
+      });
+    }).observe(document.documentElement, { childList: true, subtree: true });
+  } catch (e) {}
+
+})();
+</script>
+</body>
+</html>
